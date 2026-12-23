@@ -6,7 +6,7 @@ A face with moods, drawn entirely by a shader, that you can place on anything.
 
 The demo is a fruit stand where every fruit watches your mouse.
 
-**[See it moving and read the guide](https://claude.ai/artifact/SzBFzU7QzjyhRjT73rabr7#living-face)**
+**[See it moving and read the guide](https://khesir-tech-art-packs.vercel.app/#living-face)**
 
 ## Looks
 
