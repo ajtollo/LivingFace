@@ -1,0 +1,1 @@
+{ "name": "LivingFace.Demo", "references": ["LivingFace", "Unity.TextMeshPro", "UnityEngine.UI", "Unity.InputSystem"] }

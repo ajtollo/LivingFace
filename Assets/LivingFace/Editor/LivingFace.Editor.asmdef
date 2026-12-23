@@ -1,0 +1,1 @@
+{ "name": "LivingFace.Editor", "references": ["LivingFace", "LivingFace.Demo", "Unity.TextMeshPro", "UnityEngine.UI", "Unity.InputSystem"], "includePlatforms": ["Editor"] }
